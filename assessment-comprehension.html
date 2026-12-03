@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us</title>
+  
+  <!-- Structural Rule 1: Link external stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    /* ============================================================
+       STRUCTURAL & LAYOUT CSS ("Bones" of the About Us Page)
+       ============================================================ */
+
+    /* Default Alignments */
+    p {
+      text-align: justify;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      text-align: center;
+    }
+    img {
+      object-position: center;
+      object-fit: cover;
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Container Spacing & Layout */
+    .about-main-container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    .about-section-block {
+      padding: 50px 30px;
+      margin-bottom: 40px;
+      border-radius: 12px;
+    }
+
+    .header-group {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .header-group h1 {
+      font-size: 2.5rem;
+      margin-bottom: 12px;
+    }
+
+    .header-group h2 {
+      font-size: 2.2rem;
+      margin-bottom: 12px;
+    }
+
+    .header-group p {
+      font-size: 0.95rem;
+      text-align: center;
+    }
+
+    .short-accent-line {
+      width: 50px;
+      height: 3px;
+      margin: 15px auto 0 auto;
+    }
+
+    /* --- SECTION 1: ABOUT US HERO (SPLIT VIEW) --- */
+    .about-split-grid {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .about-split-img {
+      flex: 1;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .about-split-text {
+      flex: 1.2;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .about-split-text h3 {
+      font-size: 1.4rem;
+      text-align: left;
+    }
+
+    .about-split-text p {
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    /* --- SECTION 2: THE FOOD BRANDS (3 COLUMNS) --- */
+    .food-brands-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .brand-card {
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* FIXED LOGO CONTAINER */
+    .brand-photo-wrap {
+      width: 100%;
+      height: 220px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 15px;
+      background-color: #ffffff;
+      box-sizing: border-box;
+    }
+
+    /* FIXED LOGO FITTING */
+    .brand-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+    }
+
+    .brand-card-body {
+      padding: 20px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .brand-card-body h3 {
+      font-size: 1.2rem;
+      text-align: center;
+    }
+
+    .brand-category {
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .brand-description {
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    /* --- SECTION 3: CONTACT FLATLAY CARD --- */
+    .contact-flatlay-section {
+      padding: 60px 20px;
+      border-radius: 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .contact-card-white {
+      padding: 30px 40px;
+      border-radius: 10px;
+      display: flex;
+      gap: 40px;
+      justify-content: space-around;
+      align-items: center;
+      width: 100%;
+      max-width: 850px;
+    }
+
+    .contact-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 6px;
+    }
+
+    .contact-label {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .contact-value {
+      font-size: 1rem;
+      font-weight: bold;
+    }
+
+    /* Page-Specific Layout Responsiveness Breaks */
+    @media screen and (max-width: 850px) {
+      .about-split-grid {
+        flex-direction: column;
+      }
+      .food-brands-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+      .contact-card-white {
+        flex-direction: column;
+        gap: 20px;
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Structural Rule 2: Header Placeholder -->
+  <div id="header-placeholder"></div>
+
+  <main class="about-main-container">
+
+    <!-- Section 1: About Us Hero (Split View) -->
+    <section class="about-section-block hero-about-card">
+      <div class="header-group">
+        <h1>About Us</h1>
+        <div class="short-accent-line"></div>
+      </div>
+      <div class="about-split-grid">
+        <div class="about-split-img">
+          <img src="images/healthy-spaghetti.jpg" alt="healthy-spaghetti">
+        </div>
+        <div class="about-split-text">
+          <h3>This is what we do</h3>
+          <p>
+            At Functional Foods, we deliver customized culinary solutions engineered to elevate your daily performance.
+          </p>
+          <p>
+            Our first specialized line, CarboLoad, supplies immense stamina for exceptionally demanding schedules by combining massive carbohydrate reserves with adequate protein meant for rapid muscle recovery. These highly portable meals completely prevent midday fatigue crashes, ensuring peak endurance whether you are hiking dense forest trails, competing in grueling athletic tournaments, or navigating extensive highway commutes.
+          </p>
+          <p>
+            Next, BrainFood targets unparalleled mental acuity by utilizing specific, complex proteins that are absolutely crucial for elevated neurological performance. Rather than relying on simple sugars, these specific recipes supply your mind with targeted nutrients designed to maximize profound focus during rigorous academic lectures or intensive intellectual workloads at the office.
+          </p>
+          <p>
+            Finally, NutriKitchen proves that wholesome eating remains incredibly appetizing. You can confidently enjoy massive, guilt-free portions safely tailored for strict weight management and specific medical conditions. By rigorously eliminating artificial preservatives, heavy sodium, and refined sugars, we provide deeply savory options ideal for seniors, diabetic relatives, or fitness-minded companions. Explore our performance-driven menu today and discover exactly why our dishes taste absolutely magnificent!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: The Food Brands -->
+    <section class="about-section-block food-brands-section">
+      <div class="header-group">
+        <h2>Our Food Brands</h2>
+        <p>Explore the diverse culinary concepts under our portfolio.</p>
+        <div class="short-accent-line"></div>
+      </div>
+      <div class="food-brands-grid">
+        <!-- Brand 1 -->
+        <div class="brand-card">
+          <div class="brand-photo-wrap">
+            <img src="images/logo_carboload.jpg" alt="carboload-logo">
+          </div>
+          <div class="brand-card-body">
+            <h3>CarboLoad</h3>
+            <p class="brand-category">Eat Up & Power Up !</p>
+            <p class="brand-description">
+              CarboLoad makes sure you have all the energy you need to face the active day ahead of you. Delicious, nutritious and ready to consume on the go, it has just the right amount of protein for tissue repair to make room for the boatload of carbohydrates you need to power up your day. Be it a sports marathon, a day of driving or a trek into the woods, CarboLoad is calibrated to fuel a busy day without an energy slump. Perfect for athletes, busy bees and active people on the go.
+            </p>
+          </div>
+        </div>
+
+        <!-- Brand 2 -->
+        <div class="brand-card">
+          <div class="brand-photo-wrap">
+            <img src="images/logo_brainfood.jpg" alt="brainfood-logo">
+          </div>
+          <div class="brand-card-body">
+            <h3>Brain Food</h3>
+            <p class="brand-category">Unlock your potential !</p>
+            <p class="brand-description">
+              BrainFood Dishes are specially prepared to heighten your cognition, prep you up for a mentally taxing day or simply keep you alert in class.
+
+Unlike carbohydrates or sugar, protein is a complex molecule. There are many types of protein and each one has a specific role to play in your body – most protein is necessary for tissue repair while some are for normal locomotor activities but the most important are the ones necessary for brain function. Consuming the right protein gives your brain the right capability for clear cognition and sharp intellect.
+            </p>
+          </div>
+        </div>
+
+        <!-- Brand 3 -->
+        <div class="brand-card">
+          <div class="brand-photo-wrap">
+            <img src="images/logo_nutrikitchen.jpg" alt="nutrikitchen-logo">
+          </div>
+          <div class="brand-card-body">
+            <h3>NutriKitchen</h3>
+            <p class="brand-category">Where Nutritious is Delicious !</p>
+            <p class="brand-description">
+              NutriKitchen --- where nutritious is delicious !
+
+Indulge and eat as much as you want of these delicious and healthy dishes without gaining excess weight. Each meal is carefully put together with a careful eye out against excess sugar, unnecessary sodium and unwanted preservatives. Flavorful without being sinful, you can eat as much a generous serving as you want without having to worry about weight gain or your medical condition.
+Order NutriKitchen dishes for your elders, diabetic relatives or simply for your health-conscious husband. If your best friend is watching her weight, best to include her in the list as well !
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Contact Flatlay Card -->
+    <section class="contact-flatlay-section" style="background-image: url('images/bg-flatlay-desk.jpg');">
+      <div class="contact-card-white">
+        <div class="contact-col">
+          <span class="contact-label">Call</span>
+          <span class="contact-value">0956-400-1626</span>
+        </div>
+        <div class="contact-col">
+          <span class="contact-label">Email</span>
+          <a href="mailto:admin@mycarboload.com" class="contact-value">admin@mycarboload.com</a>
+        </div>
+        <div class="contact-col">
+          <span class="contact-label">Follow</span>
+          <a href="#" class="contact-value">Facebook</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Structural Rule 3: Footer Placeholder -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Structural Rule 4: Loader Script -->
+  <script src="include.js"></script>
+</body>
+</html>
